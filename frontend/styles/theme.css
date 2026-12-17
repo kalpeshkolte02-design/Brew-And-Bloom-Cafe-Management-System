@@ -1,0 +1,117 @@
+/* ============================================================
+   Brew & Bloom - Custom Cafe Theme (Coffee Brown, Cream, Beige, Sage)
+   ============================================================ */
+
+.stApp {
+    background-color: #FAF6F0;
+    color: #2C1810;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #EFE6D8;
+    border-right: 1px solid #DFD3C3;
+}
+
+h1, h2, h3, h4 {
+    color: #2C1810 !important;
+    font-family: 'Georgia', serif;
+}
+
+/* Primary Buttons */
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"] {
+    background-color: #4A2C2A !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover {
+    background-color: #4F7942 !important;
+}
+
+/* Secondary Buttons */
+.stButton > button {
+    border-radius: 10px !important;
+    border: 1px solid #C48A52 !important;
+    color: #2C1810 !important;
+}
+
+/* Custom Cards */
+.bb-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E6DACA;
+    border-radius: 14px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(44, 24, 16, 0.05);
+}
+
+.bb-kpi-card {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FAF6F0 100%);
+    border: 1px solid #E0D3C2;
+    border-left: 5px solid #4F7942;
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 2px 6px rgba(44, 24, 16, 0.05);
+}
+
+.bb-kpi-label {
+    font-size: 0.82rem;
+    color: #6B4F43;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+}
+
+.bb-kpi-value {
+    font-size: 1.7rem;
+    color: #2C1810;
+    font-weight: 700;
+    margin-top: 0.2rem;
+}
+
+/* Status Badges */
+.bb-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.bb-badge-green {
+    background-color: #E3F0DF;
+    color: #2E5A27;
+}
+
+.bb-badge-brown {
+    background-color: #EFE6D8;
+    color: #4A2C2A;
+}
+
+.bb-badge-amber {
+    background-color: #FBF0D9;
+    color: #8A5A00;
+}
+
+.bb-badge-red {
+    background-color: #FBE4E4;
+    color: #8C1D1D;
+}
+
+/* Live Indicator Pill */
+.bb-live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #E3F0DF;
+    color: #2E5A27;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
